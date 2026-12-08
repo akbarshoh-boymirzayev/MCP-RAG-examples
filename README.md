@@ -22,6 +22,7 @@ cd mcp_demo && python client.py && python host_demo.py
 cd rag_demo && python chunking.py && python rag_demo.py
 ```
 
-Note: on a Mac where only `python3` exists, change `command="python"` to `command="python3"`
+Note: on a Macos or Linux where only `python3` exists, change `command="python"` to `command="python3"`
 in client.py and host_demo.py.
-# MCP-RAG-examples
+
+Lecture presentation link: https://claude.ai/artifact/PDhWrU7gimUc5hdFw6u4DW#slide-8a29359bde30
