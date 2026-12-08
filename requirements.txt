@@ -1,0 +1,7 @@
+mcp>=2.3          # MCP Python SDK (v2: MCPServer)
+scikit-learn      # rag_demo: TF-IDF embedding
+numpy
+# optional:
+# anthropic                 # real LLM (Claude API)
+# sentence-transformers     # neural embeddings
+# chromadb                  # neural embeddings
